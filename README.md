@@ -255,7 +255,7 @@ frontend/src/
 
 ## 👤 Built By
 
-**Sakshi Gupta**
+**Sakshi Gupta** — [GitHub](https://github.com/sakshigupta372)
 
 ---
 
