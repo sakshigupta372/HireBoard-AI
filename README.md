@@ -17,6 +17,7 @@ Track applications on a Kanban board, tailor resumes with AI, practice mock inte
 </div>
 
 ---
+<img width="1864" height="884" alt="image" src="https://github.com/user-attachments/assets/6b6cdb28-32f3-47c9-bef5-5a0a3be5ba45" />
 
 ## ✨ Features
 
